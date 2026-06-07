@@ -1,0 +1,5 @@
+{"1": {"name": "python", "author": "laal", "price": 400, "discount": 100},
+ "2": {"name": "ml", "author": "andrew", "price": 3000, "discount": 1000}, 
+ "3": {"name": "string", "author": "string", "price": 0, "discount": 0},
+ "4": {"name": "deep learning", "author": "andrew", "price": 2000, "discount": 500}
+}
