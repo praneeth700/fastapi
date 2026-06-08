@@ -3,3 +3,4 @@ __pycache__
 sqlite/record.db
 test.py
 *.pyc
+books.db
